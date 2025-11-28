@@ -1,0 +1,110 @@
+目标： 做一个“ADI代理”核心关键词的网站。
+绑定域名： adi.elec-distributor.com
+技术栈： HTML + CSS (框架)，部署于 Cloudflare Pages。
+1. SEO与元数据优化 (SEO Strategy)
+基础要求： 网站做百度SEO优化，URL结构明晰且为静态，包含面包屑导航。生成用于SEO的网站地图 (sitemap.xml)。优化所有页面的Meta标签。所有图片添加alt属性（包含关键词）。
+Title (标题): ADI代理商_授权一级ADI亚德诺代理_力通电子
+Description (描述): 力通是ADI (Analog Devices, Inc.) 官方授权一级代理商，供应亚德诺半导体全系列产品，包括ADC/DAC、放大器、电源管理(Linear/Maxim)、DSP及射频芯片。提供原装正品、技术支持和优势价格，欢迎咨询。
+Keywords (关键词): ADI代理, ADI代理商, Analog Devices代理, 亚德诺代理 (3-5个核心)
+关键词布局 (Keyword Mapping):
+核心关键词： ADI代理, ADI代理商, 亚德诺半导体代理
+次核心/长尾关键词：
+核心词 + 国际地域： ADI代理USA, ADI代理商India, ADI日本代理, ADI韩国代理, ADI德国代理, ADI越南代理.
+产品 + 核心词： ADI ADC代理, ADI放大器代理, ADI电源管理代理, ADI DSP代理, ADI射频芯片代理.
+资质 + 核心词： ADI授权代理, ADI一级代理, ADI原厂代理.
+问题型长尾词： ADI芯片选型指南, ADI代理商联系方式, ADI官网代理查询, 替代Linear产品型号.
+页面布局：
+首页： 集中优化 ADI代理, ADI代理商, 亚德诺半导体.
+产品列表页： 优化 产品分类 + 代理 (如：精密ADC代理).
+产品详情页： 优化 具体产品型号 + 代理 (如：AD7606代理).
+解决方案页： 优化 应用领域 + ADI方案 (如：BMS电池管理方案).
+技术文章/博客： 优化长尾问题型关键词。
+2. 首页要求 (Homepage)
+风格： 专业、科技感强（蓝白主色调，符合ADI品牌色），内容丰富，SEO友好。
+模块构成：
+英雄横幅 (Hero Banner): 震撼视觉，文案强调“连接现实世界与数字世界的桥梁 —— ADI全线产品供应”。
+核心优势 (Why Choose Us): 强调原装正品、库存充足、FAE技术支持、Linear/Maxim老型号供应能力。
+核心产品领域 (Core Product Areas): 展示 模拟与混合信号、电源管理、DSP与处理器、射频与微波、传感器。
+解决方案与应用领域 (Solutions): 展示 工业自动化、仪器仪表、汽车电子(BMS/车载音频)、医疗健康、通信基础设施。
+最新动态 (Latest News): 展示ADI收购动态、新产品发布或公司库存到货信息。
+最终行动号召 (Final CTA): 引导用户“联系报价”或“提交BOM单”。
+3. 产品中心 (Product Center)
+分类列表展示： 重点分类包括 模数转换器 (ADC)、数模转换器 (DAC)、运算放大器、电源管理 (PMIC/LDO/DC-DC)、数字信号处理器 (DSP)、射频 (RF)。
+内容要求： 每个分类提供详尽中文介绍、关键参数、应用优势。
+ADI特色内容： 在描述中融入“亚德诺信号链”、“Linear电源技术”、“Maxim接口芯片”等概念。
+型号表格页：
+包含型号 (Part Number)、系列、通道数、采样率/带宽、封装、温度范围等参数列。每一列支持筛选。
+数据来源： 模拟ADI官网数据结构。
+Schema标记： 必须包含 Product Schema.org 结构化数据 (JSON-LD)。
+描述性内容 (H1下方): 增加200-300字原创描述。例如介绍“ADI精密ADC的零漂移技术”或“Silent Switcher电源技术”。
+“选型指南”入口： 链接至文章《如何为工业仪表选择合适的ADI 24位ADC？》。
+“代理商点评”/“应用解读”： FAE撰写的简短点评，例如：“AD7606是电力继保行业的首选，抗干扰能力极强。”
+配套/替代： 提供引脚兼容的替代料号推荐（如Linear与Maxim的整合型号）。
+多样化 CTA： 下载数据手册、申请样片、批量询价、技术咨询。
+FAQ模块： 针对该分类的3-5个常见技术问题。
+4. 技术支持 (Technical Support)
+分类 (Categories): 选型指南、应用笔记 (AN)、电路设计 (Reference Designs)、故障排查。
+标签系统 (Tags): AD7606, LTM4644, Blackfin, SHARC, iCoupler隔离, BMS, JESD204B。
+上下文链接： 提到 AD9361 自动链接到RF产品页；提到 LTspice 链接到仿真软件下载指南。
+相关文章推荐： 自动推荐同标签文章。
+作者简介： 设立FAE专家专栏（如：资深模拟工程师 Zhang），增加E-A-T权重。
+5. 解决方案 (Solutions)
+URL结构： 独立且清晰。
+发布5个核心方案：
+储能与电动汽车BMS方案 (重点推荐LTC681x系列)
+工业预测性维护(CbM)方案 (基于MEMS传感器)
+精密电子秤/称重仪表方案 (基于Sigma-Delta ADC)
+医疗监护(ECG/PPG)方案 (基于ADAS1000等)
+软件定义无线电(SDR)通信方案 (基于AD936x系列)
+内容结构： 方案摘要、系统框图 (Block Diagram，带alt属性)、核心优势、推荐物料清单 (BOM List) (链接至产品页)。
+6. 新闻中心 (News Center)
+分类： 公司新闻 (内部库存/放假通知)、行业动态 (ADI技术趋势/市场缺货分析)。
+Schema标记： 使用 Article 或 NewsArticle JSON-LD 标记。
+内容策略： 引用权威来源（如ADI官网、电子工程专辑）并加入代理商视角的库存建议。
+7. 详情页通用要求 (Content Depth)
+字数： 新闻、方案、技术文章详情页不少于800字。
+价值： 必须解决实际工程问题或采购痛点。
+侧边栏： 包含“热门型号推荐”、“相关技术文章”、“联系销售”表单。
+8. 结构与排版 (Structure & Typography)
+模块化布局： 现代化网格系统。
+SEO标题： 包含H1 (主标题), H2, H3 标签，层级分明。
+底部CTA： 所有内容页底部加入“获取ADI正品报价”行动号召。
+9. 关于我们 & 联系我们
+关于我们： 介绍公司作为ADI代理的历史，强调对 Linear Technology 和 Maxim Integrated 产品线的整合支持能力。
+联系我们：
+集成 contact.txt 信息。
+侧边栏/悬浮窗显示：WhatsApp: +86 15013702378, WeChat: +86 18612518271。
+10. 强化内部链接 (Internal Linking)
+产品页 <-> 技术文章 <-> 解决方案 <-> 行业新闻。形成紧密的蜘蛛网结构。
+11. 视觉与素材 (Visuals & SVG)
+SVG图标设计：
+产品类： 波形图 (代表模拟)、信号塔 (代表射频)、电池 (代表电源管理)、处理器芯片 (代表DSP)。
+通用类： 新闻、关于、联系图标。
+背景图： 生成抽象的电路板走线、正弦波纹理、芯片晶圆纹理等SVG背景，体现“高性能模拟”气质。
+Logo： 基于文本 "ADI Distributor" 或抽象三角形/波形设计的SVG Logo。
+图片URL： 列表页和详情页图片需提供准确的占位符URL和文件名建议。
+12. 响应式与样式
+适配： 完美适配移动端（Mobile First），表格在手机端可横向滚动。
+样式： CSS框架（如Tailwind CSS或Bootstrap），保持代码简洁。
+13. 网站结构 (Site Architecture)
+首页 (Homepage)
+产品中心 (Products)
+模数转换器 (ADC)
+数模转换器 (DAC)
+放大器与线性产品
+电源管理 (Power Management)
+处理器与DSP
+(每个分类下含5篇详细型号表格页)
+解决方案 (Solutions)
+BMS电池管理
+工业状态监测
+(共5个行业方案详情页)
+技术支持 (Support)
+选型指南 (如：SAR ADC vs Sigma-Delta ADC)
+应用笔记
+(共5篇技术深文)
+新闻中心 (News)
+(共5篇行业/公司新闻)
+常见问题 (FAQ)
+关于我们 (About Us)
+联系我们 (Contact Us)

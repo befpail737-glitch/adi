@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>应用笔记 - ADI代理商_授权一级ADI亚德诺代理_力通电子</title>
+    <meta name="description" content="ADI应用笔记库，包含技术应用指南、设计实例、参考电路等专业技术文档，涵盖ADC、放大器、电源管理等产品领域。">
+    <meta name="keywords" content="ADI应用笔记, 技术文档, 设计实例, 参考电路, 技术应用">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- 技术支持应用笔记页面结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "应用笔记",
+        "description": "ADI应用笔记库，提供专业技术文档和设计实例",
+        "author": {
+            "@type": "Organization",
+            "name": "力通电子"
+        },
+        "datePublished": "2023-10-15",
+        "dateModified": "2023-10-15",
+        "url": "https://adi.elec-distributor.com/support/application-notes/",
+        "articleBody": "ADI应用笔记库，包含技术应用指南、设计实例、参考电路等专业技术文档...",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://adi.elec-distributor.com/support/application-notes/"
+        },
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [{
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://adi.elec-distributor.com/"
+            }, {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "技术支持",
+                "item": "https://adi.elec-distributor.com/support/"
+            }, {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "应用笔记",
+                "item": "https://adi.elec-distributor.com/support/application-notes/"
+            }]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- 页眉 -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span class="contact-item">
+                        <i class="fas fa-phone"></i> WhatsApp: +86 15013702378
+                    </span>
+                    <span class="contact-item">
+                        <i class="fas fa-comments"></i> WeChat: +86 18612518271
+                    </span>
+                </div>
+                
+                <div class="language-switcher">
+                    <a href="/zh/support/application-notes/" class="active">中文</a> | 
+                    <a href="/en/support/application-notes/">English</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <h1>ADI Distributor</h1>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/">首页</a></li>
+                        <li><a href="/products/">产品中心</a></li>
+                        <li><a href="/solutions/">解决方案</a></li>
+                        <li><a href="/support/" class="active">技术支持</a></li>
+                        <li><a href="/news/">新闻中心</a></li>
+                        <li><a href="/about/">关于我们</a></li>
+                        <li><a href="/contact/">联系我们</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 面包屑导航 -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol>
+                    <li><a href="/">首页</a></li>
+                    <li><a href="/support/">技术支持</a></li>
+                    <li>应用笔记</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- 应用笔记页标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>应用笔记</h1>
+            <p>ADI专业技术文档库，包含设计实例、参考电路和应用指南</p>
+        </div>
+    </section>
+
+    <!-- 应用笔记概述 -->
+    <section class="notes-overview">
+        <div class="container">
+            <div class="overview-content">
+                <div class="overview-text">
+                    <h2>应用笔记概述</h2>
+                    <p>我们的应用笔记库汇集了ADI工程师和行业专家的技术经验和设计实践，涵盖从基础电路设计到复杂系统集成的各个方面。每个应用笔记都包含详细的电路分析、设计考虑和测试结果，为您的设计提供实用参考。</p>
+                    <p>应用笔记涵盖ADC、放大器、电源管理、时钟、隔离、传感器接口、电机控制、通信等多个技术领域，帮助您快速解决设计挑战。</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="/contact/" class="btn btn-primary">技术咨询</a>
+                        <a href="/support/" class="btn btn-secondary">更多支持</a>
+                    </div>
+                </div>
+                
+                <div class="overview-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-book"></i>
+                        <p>技术文档库</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 应用笔记分类 -->
+    <section class="notes-categories">
+        <div class="container">
+            <h2>应用笔记分类</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>数据转换器</h3>
+                    <p>ADC/DAC应用笔记</p>
+                    <a href="#data-converters">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>放大器应用</h3>
+                    <p>运放、仪表放大器等</p>
+                    <a href="#amplifiers">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h3>电源管理</h3>
+                    <p>LDO、DC-DC设计指南</p>
+                    <a href="#power-mgmt">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <h3>射频应用</h3>
+                    <p>射频电路设计笔记</p>
+                    <a href="#rf-notes">查看详情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据转换器应用笔记 -->
+    <section id="data-converters" class="notes-section">
+        <div class="container">
+            <h2><i class="fas fa-wave-square"></i> 数据转换器应用笔记</h2>
+            <div class="notes-list">
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1383/">AN-1383: 高速ADC输入驱动电路设计</a></h3>
+                        <span class="note-date">2023-05-15</span>
+                    </div>
+                    <div class="note-content">
+                        <p>本文介绍高速ADC输入驱动电路的设计考虑，包括放大器选择、阻抗匹配、PCB布局等关键因素，以实现最佳性能。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">AD9680, ADA4940</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1278/">AN-1278: Σ-Δ ADC前端设计指南</a></h3>
+                        <span class="note-date">2023-04-20</span>
+                    </div>
+                    <div class="note-content">
+                        <p>详细说明Σ-Δ ADC的前端设计要求，包括抗混叠滤波器设计、参考电压处理和噪声分析。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">AD719x, ADA409</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1192/">AN-1192: 低功耗ADC电池供电设计</a></h3>
+                        <span class="note-date">2023-03-10</span>
+                    </div>
+                    <div class="note-content">
+                        <p>探讨电池供电应用中ADC的选择和使用策略，以最大化电池寿命并满足性能要求。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">AD7689, ADP125</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 放大器应用笔记 -->
+    <section id="amplifiers" class="notes-section">
+        <div class="container">
+            <h2><i class="fas fa-bolt"></i> 放大器应用笔记</h2>
+            <div class="notes-list">
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1395/">AN-1395: 仪表放大器电路设计要点</a></h3>
+                        <span class="note-date">2023-06-05</span>
+                    </div>
+                    <div class="note-content">
+                        <p>详细介绍仪表放大器的电路设计考虑，包括增益设置、共模抑制比优化和PCB布局指南。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">AD8421, AD8226</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1223/">AN-1223: 高速放大器稳定性分析</a></h3>
+                        <span class="note-date">2023-05-25</span>
+                    </div>
+                    <div class="note-content">
+                        <p>分析高速放大器的稳定性问题，提供补偿技术和PCB布局建议。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">ADA4897, AD8009</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1320/">AN-1320: 低功耗传感器接口设计</a></h3>
+                        <span class="note-date">2023-04-15</span>
+                    </div>
+                    <div class="note-content">
+                        <p>为低功耗传感器应用设计信号调理电路，平衡性能和功耗要求。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">ADA4500, AD8605</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 电源管理应用笔记 -->
+    <section id="power-mgmt" class="notes-section">
+        <div class="container">
+            <h2><i class="fas fa-battery-full"></i> 电源管理应用笔记</h2>
+            <div class="notes-list">
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1464/">AN-1464: Silent Switcher EMI优化设计</a></h3>
+                        <span class="note-date">2023-07-15</span>
+                    </div>
+                    <div class="note-content">
+                        <p>探讨Silent Switcher技术的EMI优化方法，包括PCB布局、滤波器设计和测试技术。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">LTM8003, LTM8004</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1384/">AN-1384: 低噪声LDO设计指南</a></h3>
+                        <span class="note-date">2023-06-20</span>
+                    </div>
+                    <div class="note-content">
+                        <p>设计超低噪声LDO系统，满足高精度ADC和时钟电路的电源要求。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">LT3045, ADM7150</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1245/">AN-1245: 动态负载响应优化</a></h3>
+                        <span class="note-date">2023-05-30</span>
+                    </div>
+                    <div class="note-content">
+                        <p>分析电源动态负载响应特性，提供补偿和优化策略。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">LT1761, ADP7102</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 射频应用笔记 -->
+    <section id="rf-notes" class="notes-section">
+        <div class="container">
+            <h2><i class="fas fa-satellite"></i> 射频应用笔记</h2>
+            <div class="notes-list">
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1354/">AN-1354: 射频放大器匹配网络设计</a></h3>
+                        <span class="note-date">2023-08-10</span>
+                    </div>
+                    <div class="note-content">
+                        <p>设计射频放大器的输入输出匹配网络，优化增益、噪声和稳定性。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">HMC923, HMC1021</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1321/">AN-1321: PLL频率合成器设计</a></h3>
+                        <span class="note-date">2023-07-25</span>
+                    </div>
+                    <div class="note-content">
+                        <p>设计低相噪PLL频率合成器，包括环路滤波器设计和器件选择。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">ADF4355, ADF5355</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="note-item">
+                    <div class="note-header">
+                        <h3><a href="an-1184/">AN-1184: SDR射频前端设计</a></h3>
+                        <span class="note-date">2023-06-15</span>
+                    </div>
+                    <div class="note-content">
+                        <p>为软件定义无线电设计高性能射频前端，平衡线性度、噪声和功耗。</p>
+                        <div class="note-meta">
+                            <span class="note-type">应用笔记</span>
+                            <span class="note-products">AD9361, ADL5602</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 搜索功能 -->
+    <section class="search-notes">
+        <div class="container">
+            <h2><i class="fas fa-search"></i> 搜索应用笔记</h2>
+            <div class="search-box">
+                <input type="text" id="notes-search" placeholder="输入关键词搜索应用笔记...">
+                <button id="search-btn" class="btn btn-primary">搜索</button>
+            </div>
+            
+            <div class="search-filters">
+                <select id="category-filter">
+                    <option value="">所有类别</option>
+                    <option value="data-converters">数据转换器</option>
+                    <option value="amplifiers">放大器</option>
+                    <option value="power">电源管理</option>
+                    <option value="rf">射频</option>
+                </select>
+                
+                <select id="product-filter">
+                    <option value="">所有产品</option>
+                    <option value="ad7606">AD7606</option>
+                    <option value="ad9680">AD9680</option>
+                    <option value="lt3045">LT3045</option>
+                    <option value="ad8421">AD8421</option>
+                </select>
+                
+                <button id="apply-filters" class="btn btn-secondary">筛选</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最新应用笔记 -->
+    <section class="latest-notes">
+        <div class="container">
+            <h2><i class="fas fa-star"></i> 最新应用笔记</h2>
+            <div class="notes-grid">
+                <div class="latest-note">
+                    <h3><a href="an-2063/">AN-2063: 高温环境下的ADC设计</a></h3>
+                    <p>探讨在125°C以上高温环境下ADC的选型和应用注意事项</p>
+                    <div class="note-info">
+                        <span class="note-date">2023-09-10</span>
+                        <span class="note-category">数据转换器</span>
+                    </div>
+                </div>
+                
+                <div class="latest-note">
+                    <h3><a href="an-2062/">AN-2062: 电池供电系统的电源管理</a></h3>
+                    <p>完整电池管理系统设计，包括充电、保护和电量监测</p>
+                    <div class="note-info">
+                        <span class="note-date">2023-09-05</span>
+                        <span class="note-category">电源管理</span>
+                    </div>
+                </div>
+                
+                <div class="latest-note">
+                    <h3><a href="an-2061/">AN-2061: 医疗设备中的低噪声设计</a></h3>
+                    <p>医疗级设备中的低噪声电路设计实践和EMC考虑</p>
+                    <div class="note-info">
+                        <span class="note-date">2023-08-28</span>
+                        <span class="note-category">放大器</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技术支持 -->
+    <section class="tech-support">
+        <div class="container">
+            <div class="support-content">
+                <div class="support-text">
+                    <h2>需要特定应用的技术支持？</h2>
+                    <p>如果找不到所需的应用笔记，或需要针对特定应用的定制化建议，我们的FAE团队可为您提供专门的技术支持。</p>
+                    <ul>
+                        <li>定制化应用方案</li>
+                        <li>电路设计验证</li>
+                        <li>系统级优化建议</li>
+                        <li>现场技术支持</li>
+                    </ul>
+                    <a href="/contact/" class="btn btn-primary">联系技术支持</a>
+                </div>
+                
+                <div class="support-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>技术专家</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>产品中心</h3>
+                    <ul>
+                        <li><a href="../../products/adc/">模数转换器 (ADC)</a></li>
+                        <li><a href="../../products/dac/">数模转换器 (DAC)</a></li>
+                        <li><a href="../../products/amplifiers/">放大器与线性产品</a></li>
+                        <li><a href="../../products/power/">电源管理</a></li>
+                        <li><a href="../../products/dsp/">处理器与DSP</a></li>
+                        <li><a href="../../products/rf/">射频与微波</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>解决方案</h3>
+                    <ul>
+                        <li><a href="../../solutions/bms/">BMS电池管理</a></li>
+                        <li><a href="../../solutions/cbm/">工业状态监测</a></li>
+                        <li><a href="../../solutions/weighing/">精密称重仪表</a></li>
+                        <li><a href="../../solutions/medical/">医疗监护方案</a></li>
+                        <li><a href="../../solutions/sdr/">软件定义无线电</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>技术支持</h3>
+                    <ul>
+                        <li><a href="../selection-guide/">选型指南</a></li>
+                        <li><a href="../application-notes/">应用笔记</a></li>
+                        <li><a href="../reference-designs/">参考设计</a></li>
+                        <li><a href="../troubleshooting/">故障排查</a></li>
+                        <li><a href="../fae-experts/">FAE专家</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 香港科学园</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:hk@elec-distributor.com">hk@elec-distributor.com</a></li>
+                        <li><i class="fas fa-phone"></i> WhatsApp: +86 15013702378</li>
+                        <li><i class="fas fa-comments"></i> WeChat: +86 18612518271</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 力通电子 (LiTong Group). ADI授权代理商. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        // 应用笔记页面交互功能
+        document.addEventListener('DOMContentLoaded', function() {
+            // 搜索功能
+            const searchBtn = document.getElementById('search-btn');
+            const searchInput = document.getElementById('notes-search');
+            
+            if (searchBtn && searchInput) {
+                searchBtn.addEventListener('click', function() {
+                    const searchTerm = searchInput.value.trim();
+                    if (searchTerm) {
+                        alert('搜索功能：将在应用笔记中搜索 "' + searchTerm + '"');
+                    }
+                });
+                
+                searchInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        searchBtn.click();
+                    }
+                });
+            }
+            
+            // 筛选功能
+            const filterBtn = document.getElementById('apply-filters');
+            if (filterBtn) {
+                filterBtn.addEventListener('click', function() {
+                    const category = document.getElementById('category-filter').value;
+                    const product = document.getElementById('product-filter').value;
+                    
+                    let filterDesc = '';
+                    if (category) filterDesc += '类别: ' + category + ' ';
+                    if (product) filterDesc += '产品: ' + product;
+                    
+                    if (filterDesc) {
+                        alert('应用筛选条件: ' + filterDesc);
+                    } else {
+                        alert('显示所有应用笔记');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

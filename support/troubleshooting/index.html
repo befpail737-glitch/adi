@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>故障排查 - ADI代理商_授权一级ADI亚德诺代理_力通电子</title>
+    <meta name="description" content="ADI产品故障排查指南，提供常见问题解决方案、故障诊断流程和维修建议，帮助您快速解决技术问题。">
+    <meta name="keywords" content="ADI故障排查, 技术问题解决, 故障诊断, 电路维修, 问题解决">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- 技术支持故障排查页面结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "故障排查",
+        "description": "ADI产品故障排查指南",
+        "author": {
+            "@type": "Organization",
+            "name": "力通电子"
+        },
+        "datePublished": "2023-10-15",
+        "dateModified": "2023-10-15",
+        "url": "https://adi.elec-distributor.com/support/troubleshooting/",
+        "articleBody": "ADI产品故障排查指南，提供常见问题解决方案、故障诊断流程...",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://adi.elec-distributor.com/support/troubleshooting/"
+        },
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [{
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://adi.elec-distributor.com/"
+            }, {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "技术支持",
+                "item": "https://adi.elec-distributor.com/support/"
+            }, {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "故障排查",
+                "item": "https://adi.elec-distributor.com/support/troubleshooting/"
+            }]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- 页眉 -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span class="contact-item">
+                        <i class="fas fa-phone"></i> WhatsApp: +86 15013702378
+                    </span>
+                    <span class="contact-item">
+                        <i class="fas fa-comments"></i> WeChat: +86 18612518271
+                    </span>
+                </div>
+                
+                <div class="language-switcher">
+                    <a href="/zh/support/troubleshooting/" class="active">中文</a> | 
+                    <a href="/en/support/troubleshooting/">English</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <h1>ADI Distributor</h1>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/">首页</a></li>
+                        <li><a href="/products/">产品中心</a></li>
+                        <li><a href="/solutions/">解决方案</a></li>
+                        <li><a href="/support/" class="active">技术支持</a></li>
+                        <li><a href="/news/">新闻中心</a></li>
+                        <li><a href="/about/">关于我们</a></li>
+                        <li><a href="/contact/">联系我们</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 面包屑导航 -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol>
+                    <li><a href="/">首页</a></li>
+                    <li><a href="/support/">技术支持</a></li>
+                    <li>故障排查</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- 故障排查页标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>故障排查</h1>
+            <p>常见问题解决方案、故障诊断流程和维修建议</p>
+        </div>
+    </section>
+
+    <!-- 故障排查概述 -->
+    <section class="troubleshooting-overview">
+        <div class="container">
+            <div class="overview-content">
+                <div class="overview-text">
+                    <h2>故障排查概述</h2>
+                    <p>我们的故障排查指南帮助您快速识别和解决ADI产品在实际应用中遇到的技术问题。无论是电路设计问题、性能异常还是系统集成挑战，这些指南都能为您提供系统的解决方案。</p>
+                    <p>故障排查流程遵循从简单到复杂、从外部到内部的原则，帮助您高效定位问题根源并实施解决方案。</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="/contact/" class="btn btn-primary">寻求帮助</a>
+                        <a href="/support/" class="btn btn-secondary">更多支持</a>
+                    </div>
+                </div>
+                
+                <div class="overview-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-search"></i>
+                        <p>故障诊断</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 故障排查分类 -->
+    <section class="troubleshooting-categories">
+        <div class="container">
+            <h2>故障排查分类</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>数据转换器问题</h3>
+                    <p>ADC/DAC性能问题</p>
+                    <a href="#converter-issues">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>放大器问题</h3>
+                    <p>运放、仪表放大器故障</p>
+                    <a href="#amp-issues">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h3>电源问题</h3>
+                    <p>LDO、DC-DC故障诊断</p>
+                    <a href="#power-issues">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <h3>射频问题</h3>
+                    <p>RF电路故障排查</p>
+                    <a href="#rf-issues">查看详情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据转换器故障排查 -->
+    <section id="converter-issues" class="troubleshooting-section">
+        <div class="container">
+            <h2><i class="fas fa-wave-square"></i> 数据转换器故障排查</h2>
+            <div class="troubleshooting-list">
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>ADC精度不达标</h3>
+                        <div class="issue-type">性能问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>测量结果误差较大</li>
+                                <li>信噪比不满足要求</li>
+                                <li>有效位数不足</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>电源噪声过大</li>
+                                <li>参考电压不稳定</li>
+                                <li>输入信号带宽不匹配</li>
+                                <li>PCB布局不合理</li>
+                                <li>前端驱动能力不足</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>改善电源滤波，使用低噪声LDO</li>
+                                <li>加强参考电压滤波，使用专用参考源</li>
+                                <li>添加抗混叠滤波器</li>
+                                <li>优化PCB布局，减少串扰</li>
+                                <li>增加缓冲放大器</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>使用精密信号源测试</li>
+                                <li>测量电源和参考电压噪声</li>
+                                <li>分析频域特性</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>DAC输出异常</h3>
+                        <div class="issue-type">输出问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>输出信号失真</li>
+                                <li>输出幅值不正确</li>
+                                <li>建立时间过长</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>电源纹波过大</li>
+                                <li>负载阻抗不匹配</li>
+                                <li>参考电压精度不足</li>
+                                <li>时序不满足要求</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>优化电源设计，降低纹波</li>
+                                <li>调整负载阻抗或增加缓冲器</li>
+                                <li>使用高精度参考电压</li>
+                                <li>检查并修正时序参数</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>频谱分析仪检查输出质量</li>
+                                <li>示波器观察时序</li>
+                                <li>万用表测量直流精度</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>通信接口问题</h3>
+                        <div class="issue-type">接口问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>无法读取寄存器</li>
+                                <li>数据传输错误</li>
+                                <li>时序不符合要求</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>时钟频率过高</li>
+                                <li>信号完整性差</li>
+                                <li>上电时序问题</li>
+                                <li>MOSI/MISO线接反</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>降低时钟频率到安全范围</li>
+                                <li>优化布线，增加端接电阻</li>
+                                <li>确保正确上电时序</li>
+                                <li>检查并修正接口连接</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>逻辑分析仪观察通信波形</li>
+                                <li>示波器检查信号质量</li>
+                                <li>寄存器回读验证</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 放大器故障排查 -->
+    <section id="amp-issues" class="troubleshooting-section">
+        <div class="container">
+            <h2><i class="fas fa-bolt"></i> 放大器故障排查</h2>
+            <div class="troubleshooting-list">
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>运算放大器饱和</h3>
+                        <div class="issue-type">输出问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>输出始终为电源电压</li>
+                                <li>增益异常</li>
+                                <li>无法正常放大信号</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>输入信号超出共模范围</li>
+                                <li>反馈回路开路</li>
+                                <li>电源连接错误</li>
+                                <li>输入偏置电流过大</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>确保输入信号在共模范围内</li>
+                                <li>检查反馈回路连接</li>
+                                <li>验证电源连接正确</li>
+                                <li>调整输入偏置电流补偿</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>示波器观察输入输出波形</li>
+                                <li>万用表测量静态工作点</li>
+                                <li>检查反馈回路完整性</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>仪表放大器共模抑制比低</h3>
+                        <div class="issue-type">性能问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>共模信号被放大</li>
+                                <li>噪声抑制效果差</li>
+                                <li>精度不达标</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>外部电阻匹配差</li>
+                                <li>PCB布局不对称</li>
+                                <li>电源去耦不足</li>
+                                <li>输入线缆屏蔽不良</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>使用精密匹配电阻</li>
+                                <li>优化PCB布局对称性</li>
+                                <li>加强电源去耦设计</li>
+                                <li>使用屏蔽线缆</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>共模抑制比测试</li>
+                                <li>差分输入响应测试</li>
+                                <li>电源纹波测量</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 电源故障排查 -->
+    <section id="power-issues" class="troubleshooting-section">
+        <div class="container">
+            <h2><i class="fas fa-battery-full"></i> 电源故障排查</h2>
+            <div class="troubleshooting-list">
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>LDO输出噪声大</h3>
+                        <div class="issue-type">噪声问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>输出电压纹波过大</li>
+                                <li>影响下游电路性能</li>
+                                <li>频谱分析显示噪声峰</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>输入滤波不足</li>
+                                <li>输出电容ESR不合适</li>
+                                <li>旁路电容缺失</li>
+                                <li>PCB布局不合理</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>增加输入滤波电容</li>
+                                <li>选择合适ESR的输出电容</li>
+                                <li>添加旁路电容到噪声引脚</li>
+                                <li>优化电源地平面布局</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>示波器测量输出纹波</li>
+                                <li>频谱分析仪观察噪声特性</li>
+                                <li>负载瞬态响应测试</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>DC-DC转换器振荡</h3>
+                        <div class="issue-type">稳定性问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>输出电压振荡</li>
+                                <li>效率异常低下</li>
+                                <li>可能损坏器件</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>环路补偿不当</li>
+                                <li>输出电容不合适</li>
+                                <li>反馈网络受干扰</li>
+                                <li>负载瞬态响应差</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>重新设计环路补偿网络</li>
+                                <li>选择合适类型和容值的电容</li>
+                                <li>加强反馈网络屏蔽</li>
+                                <li>调整控制环路参数</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>示波器观察输出稳定性</li>
+                                <li>负载瞬态响应测试</li>
+                                <li>环路响应分析</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 射频故障排查 -->
+    <section id="rf-issues" class="troubleshooting-section">
+        <div class="container">
+            <h2><i class="fas fa-satellite"></i> 射频故障排查</h2>
+            <div class="troubleshooting-list">
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>射频放大器自激</h3>
+                        <div class="issue-type">稳定性问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>非预期的振荡信号</li>
+                                <li>增益和稳定性异常</li>
+                                <li>可能损坏器件</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>反馈路径存在</li>
+                                <li>电源去耦不足</li>
+                                <li>接地不良</li>
+                                <li>屏蔽不充分</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>消除意外反馈路径</li>
+                                <li>加强电源去耦</li>
+                                <li>优化接地设计</li>
+                                <li>增强屏蔽措施</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>频谱分析仪观察频谱</li>
+                                <li>网络分析仪测量S参数</li>
+                                <li>功率计测量输出功率</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="issue-item">
+                    <div class="issue-header">
+                        <h3>混频器性能异常</h3>
+                        <div class="issue-type">性能问题</div>
+                    </div>
+                    <div class="issue-content">
+                        <div class="issue-symptoms">
+                            <h4>症状</h4>
+                            <ul>
+                                <li>转换损耗过大</li>
+                                <li>端口隔离度差</li>
+                                <li>互调产物增多</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-causes">
+                            <h4>可能原因</h4>
+                            <ul>
+                                <li>LO驱动功率不当</li>
+                                <li>输入匹配不良</li>
+                                <li>偏置电路问题</li>
+                                <li>温度影响</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="issue-solutions">
+                            <h4>解决方案</h4>
+                            <ol>
+                                <li>调整LO驱动功率到推荐范围</li>
+                                <li>优化输入输出匹配网络</li>
+                                <li>验证偏置电路设计</li>
+                                <li>考虑温度补偿措施</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="issue-test">
+                            <h4>验证方法</h4>
+                            <ul>
+                                <li>网络分析仪测量端口特性</li>
+                                <li>频谱分析仪观察互调产物</li>
+                                <li>功率计验证增益特性</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 故障排查工具 -->
+    <section class="troubleshooting-tools">
+        <div class="container">
+            <h2><i class="fas fa-toolbox"></i> 故障排查工具</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <h3>问题诊断清单</h3>
+                    <p>系统化的故障排查步骤清单</p>
+                    <a href="/support/tools/diagnosis-checklist.pdf" class="btn btn-secondary">下载清单</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>参数计算工具</h3>
+                    <p>在线计算器辅助分析</p>
+                    <a href="/support/tools/param-calculator/" class="btn btn-secondary">使用工具</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>测试标准</h3>
+                    <p>标准化测试方法和步骤</p>
+                    <a href="/support/tools/test-standards.pdf" class="btn btn-secondary">下载标准</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>调试视频</h3>
+                    <p>实际故障排查演示视频</p>
+                    <a href="/support/tools/debug-videos/" class="btn btn-secondary">观看视频</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 预防措施 -->
+    <section class="preventive-measures">
+        <div class="container">
+            <h2><i class="fas fa-shield-alt"></i> 预防措施</h2>
+            <div class="measures-content">
+                <div class="measures-list">
+                    <h3>设计阶段预防</h3>
+                    <ul>
+                        <li>充分的器件选型验证</li>
+                        <li>严格的电路仿真验证</li>
+                        <li>考虑环境因素影响</li>
+                        <li>预留调试测试点</li>
+                    </ul>
+                </div>
+                
+                <div class="measures-list">
+                    <h3>制造阶段预防</h3>
+                    <ul>
+                        <li>严格的PCB制造工艺</li>
+                        <li>器件来料检验</li>
+                        <li>生产过程控制</li>
+                        <li>功能测试验证</li>
+                    </ul>
+                </div>
+                
+                <div class="measures-list">
+                    <h3>使用阶段预防</h3>
+                    <ul>
+                        <li>遵守操作规范</li>
+                        <li>定期维护检查</li>
+                        <li>环境监控</li>
+                        <li>备份配置参数</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系技术支持 -->
+    <section class="contact-support">
+        <div class="container">
+            <div class="support-content">
+                <div class="support-text">
+                    <h2>需要专业的技术支持？</h2>
+                    <p>如果上述故障排查指南未能解决您的问题，或您需要专业的技术支持服务，请立即联系我们。我们的FAE团队将为您提供一对一的技术支持。</p>
+                    <div class="contact-options">
+                        <div class="option">
+                            <i class="fas fa-envelope"></i>
+                            <span>tech@elec-distributor.com</span>
+                        </div>
+                        <div class="option">
+                            <i class="fas fa-phone"></i>
+                            <span>+86 15013702378</span>
+                        </div>
+                    </div>
+                    <a href="/contact/" class="btn btn-primary">提交技术问题</a>
+                </div>
+                
+                <div class="support-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-headset"></i>
+                        <p>技术支持</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>产品中心</h3>
+                    <ul>
+                        <li><a href="../../products/adc/">模数转换器 (ADC)</a></li>
+                        <li><a href="../../products/dac/">数模转换器 (DAC)</a></li>
+                        <li><a href="../../products/amplifiers/">放大器与线性产品</a></li>
+                        <li><a href="../../products/power/">电源管理</a></li>
+                        <li><a href="../../products/dsp/">处理器与DSP</a></li>
+                        <li><a href="../../products/rf/">射频与微波</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>解决方案</h3>
+                    <ul>
+                        <li><a href="../../solutions/bms/">BMS电池管理</a></li>
+                        <li><a href="../../solutions/cbm/">工业状态监测</a></li>
+                        <li><a href="../../solutions/weighing/">精密称重仪表</a></li>
+                        <li><a href="../../solutions/medical/">医疗监护方案</a></li>
+                        <li><a href="../../solutions/sdr/">软件定义无线电</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>技术支持</h3>
+                    <ul>
+                        <li><a href="../selection-guide/">选型指南</a></li>
+                        <li><a href="../application-notes/">应用笔记</a></li>
+                        <li><a href="../reference-designs/">参考设计</a></li>
+                        <li><a href="../troubleshooting/">故障排查</a></li>
+                        <li><a href="../fae-experts/">FAE专家</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 香港科学园</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:hk@elec-distributor.com">hk@elec-distributor.com</a></li>
+                        <li><i class="fas fa-phone"></i> WhatsApp: +86 15013702378</li>
+                        <li><i class="fas fa-comments"></i> WeChat: +86 18612518271</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 力通电子 (LiTong Group). ADI授权代理商. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选型指南 - ADI代理商_授权一级ADI亚德诺代理_力通电子</title>
+    <meta name="description" content="ADI产品选型指南，提供SAR ADC vs Sigma-Delta ADC、工业ADC选型、电源管理选型等专业技术指导。">
+    <meta name="keywords" content="ADI选型指南, ADC选型, 电源管理选型, 放大器选型, 选型工具">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- 技术支持选型指南页面结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "选型指南",
+        "description": "ADI产品选型指南，提供专业技术指导",
+        "author": {
+            "@type": "Organization",
+            "name": "力通电子"
+        },
+        "datePublished": "2023-10-15",
+        "dateModified": "2023-10-15",
+        "url": "https://adi.elec-distributor.com/support/selection-guide/",
+        "articleBody": "提供ADI产品选型的专业技术指导和建议...",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://adi.elec-distributor.com/support/selection-guide/"
+        },
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [{
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://adi.elec-distributor.com/"
+            }, {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "技术支持",
+                "item": "https://adi.elec-distributor.com/support/"
+            }, {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "选型指南",
+                "item": "https://adi.elec-distributor.com/support/selection-guide/"
+            }]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- 页眉 -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span class="contact-item">
+                        <i class="fas fa-phone"></i> WhatsApp: +86 15013702378
+                    </span>
+                    <span class="contact-item">
+                        <i class="fas fa-comments"></i> WeChat: +86 18612518271
+                    </span>
+                </div>
+                
+                <div class="language-switcher">
+                    <a href="/zh/support/selection-guide/" class="active">中文</a> | 
+                    <a href="/en/support/selection-guide/">English</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <h1>ADI Distributor</h1>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/">首页</a></li>
+                        <li><a href="/products/">产品中心</a></li>
+                        <li><a href="/solutions/">解决方案</a></li>
+                        <li><a href="/support/" class="active">技术支持</a></li>
+                        <li><a href="/news/">新闻中心</a></li>
+                        <li><a href="/about/">关于我们</a></li>
+                        <li><a href="/contact/">联系我们</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 面包屑导航 -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol>
+                    <li><a href="/">首页</a></li>
+                    <li><a href="/support/">技术支持</a></li>
+                    <li>选型指南</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- 选型指南页标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>选型指南</h1>
+            <p>专业的ADI产品选型指导，帮助您选择最适合的应用器件</p>
+        </div>
+    </section>
+
+    <!-- 选型指南概述 -->
+    <section class="guide-overview">
+        <div class="container">
+            <div class="overview-content">
+                <div class="overview-text">
+                    <h2>选型指南概述</h2>
+                    <p>我们的选型指南基于ADI专业技术团队的丰富经验，为您提供从基本概念到具体选型的全面指导。无论您是初学者还是经验丰富的工程师，都能在这里找到有价值的技术参考。</p>
+                    <p>每个选型指南都包含技术原理、关键参数、选型流程和实际应用案例，帮助您快速做出正确的器件选择。</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="/contact/" class="btn btn-primary">技术咨询</a>
+                        <a href="/support/" class="btn btn-secondary">更多支持</a>
+                    </div>
+                </div>
+                
+                <div class="overview-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-check-circle"></i>
+                        <p>选型流程图</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 选型指南分类 -->
+    <section class="guide-categories">
+        <div class="container">
+            <h2>选型指南分类</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>ADC选型指南</h3>
+                    <p>SAR vs Sigma-Delta, 工业应用选型</p>
+                    <a href="#adc-selection">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h3>电源管理选型</h3>
+                    <p>LDO vs DC-DC, 效率优化选型</p>
+                    <a href="#power-selection">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>放大器选型</h3>
+                    <p>运算放大器, 仪表放大器选型</p>
+                    <a href="#amp-selection">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <h3>RF选型指南</h3>
+                    <p>射频器件选型参考</p>
+                    <a href="#rf-selection">查看详情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADC选型指南 -->
+    <section id="adc-selection" class="guide-section">
+        <div class="container">
+            <h2><i class="fas fa-wave-square"></i> ADC选型指南</h2>
+            <div class="guide-list">
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="sar-vs-sigma-delta/">SAR ADC vs Sigma-Delta ADC</a></h3>
+                        <span class="guide-type">技术对比</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>了解两种主要ADC架构的差异、优缺点和适用场景，帮助您根据应用需求选择最合适的ADC类型。</p>
+                        <ul>
+                            <li>速度vs精度权衡</li>
+                            <li>功耗考虑因素</li>
+                            <li>抗混叠滤波要求</li>
+                            <li>应用场景推荐</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="industrial-adc/">为工业仪表选择24位ADC</a></h3>
+                        <span class="guide-type">应用指南</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>高精度工业测量应用的ADC选择指南，重点考虑噪声、漂移、EMC等因素。</p>
+                        <ul>
+                            <li>噪声密度分析</li>
+                            <li>长期稳定性评估</li>
+                            <li>工业环境适应性</li>
+                            <li>性价比优化</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="high-speed-adc/">高速ADC选型指南</a></h3>
+                        <span class="guide-type">性能导向</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>为通信、雷达等高速应用选择合适ADC的详细指南，重点关注SFDR、ENOB、功耗等参数。</p>
+                        <ul>
+                            <li>采样率要求分析</li>
+                            <li>动态性能指标</li>
+                            <li>数据接口选择</li>
+                            <li>时钟方案设计</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 电源管理选型指南 -->
+    <section id="power-selection" class="guide-section">
+        <div class="container">
+            <h2><i class="fas fa-battery-full"></i> 电源管理选型指南</h2>
+            <div class="guide-list">
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="ldo-vs-dcdc/">LDO vs DC-DC转换器</a></h3>
+                        <span class="guide-type">技术对比</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>比较LDO和DC-DC转换器的特点，帮助您根据效率、噪声、成本等要求选择合适方案。</p>
+                        <ul>
+                            <li>效率vs噪声权衡</li>
+                            <li>输入输出压差考虑</li>
+                            <li>PCB面积要求</li>
+                            <li>EMI要求分析</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="power-design/">低功耗应用电源设计</a></h3>
+                        <span class="guide-type">应用指南</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>为电池供电设备设计低功耗电源系统的完整指南，涵盖器件选择、电路设计和系统优化。</p>
+                        <ul>
+                            <li>静态电流优化</li>
+                            <li>电源模式管理</li>
+                            <li>电池寿命计算</li>
+                            <li>能量收集技术</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="high-efficiency-power/">高效率电源转换设计</a></h3>
+                        <span class="guide-type">性能导向</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>设计90%+效率电源转换器的详细指南，从器件选择到电路优化的全方位指导。</p>
+                        <ul>
+                            <li>开关频率选择</li>
+                            <li>磁性元件设计</li>
+                            <li>PCB布局优化</li>
+                            <li>效率测试方法</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 放大器选型指南 -->
+    <section id="amp-selection" class="guide-section">
+        <div class="container">
+            <h2><i class="fas fa-bolt"></i> 放大器选型指南</h2>
+            <div class="guide-list">
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="op-amp-selection/">运算放大器选型指南</a></h3>
+                        <span class="guide-type">技术对比</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>根据应用需求选择合适运算放大器的完整指南，涵盖电压、电流、频率、精度等关键参数。</p>
+                        <ul>
+                            <li>增益带宽积选择</li>
+                            <li>输入偏置电流要求</li>
+                            <li>轨到轨特性分析</li>
+                            <li>稳定性考虑</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="in-amp-design/">仪表放大器电路设计</a></h3>
+                        <span class="guide-type">应用指南</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>设计高性能仪表放大器电路的详细指南，重点关注共模抑制比、噪声和漂移等关键指标。</p>
+                        <ul>
+                            <li>增益设置电阻选择</li>
+                            <li>外部滤波设计</li>
+                            <li>PCB布局要求</li>
+                            <li>温度补偿技术</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="guide-item">
+                    <div class="guide-header">
+                        <h3><a href="high-speed-amp/">高速放大器选型</a></h3>
+                        <span class="guide-type">性能导向</span>
+                    </div>
+                    <div class="guide-content">
+                        <p>为高速信号处理应用选择合适放大器的指南，重点关注压摆率、带宽和失真等参数。</p>
+                        <ul>
+                            <li>压摆率要求分析</li>
+                            <li>小/大信号带宽</li>
+                            <li>谐波失真优化</li>
+                            <li>负载驱动能力</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 选型工具 -->
+    <section class="selection-tools">
+        <div class="container">
+            <h2><i class="fas fa-calculator"></i> 选型工具</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h3>ADC参数计算器</h3>
+                    <p>根据应用需求计算所需ADC参数</p>
+                    <a href="/support/tools/adc-calculator/" class="btn btn-secondary">使用工具</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-battery-three-quarters"></i>
+                    </div>
+                    <h3>电源效率计算器</h3>
+                    <p>计算LDO和DC-DC效率对比</p>
+                    <a href="/support/tools/power-calculator/" class="btn btn-secondary">使用工具</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <h3>热设计计算器</h3>
+                    <p>计算器件功耗和散热要求</p>
+                    <a href="/support/tools/thermal-calculator/" class="btn btn-secondary">使用工具</a>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <h3>传感器接口设计工具</h3>
+                    <p>设计传感器信号调理电路</p>
+                    <a href="/support/tools/sensor-calculator/" class="btn btn-secondary">使用工具</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAE支持 -->
+    <section class="fae-support">
+        <div class="container">
+            <div class="support-content">
+                <div class="support-text">
+                    <h2>需要专家选型建议？</h2>
+                    <p>我们的FAE团队拥有丰富的行业经验，可为您提供专业的器件选型建议和系统设计指导</p>
+                    <ul>
+                        <li>应用需求分析</li>
+                        <li>器件选型建议</li>
+                        <li>电路设计指导</li>
+                        <li>性能优化建议</li>
+                    </ul>
+                    <a href="/contact/" class="btn btn-primary">联系FAE</a>
+                </div>
+                
+                <div class="support-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>FAE专家</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>产品中心</h3>
+                    <ul>
+                        <li><a href="../../products/adc/">模数转换器 (ADC)</a></li>
+                        <li><a href="../../products/dac/">数模转换器 (DAC)</a></li>
+                        <li><a href="../../products/amplifiers/">放大器与线性产品</a></li>
+                        <li><a href="../../products/power/">电源管理</a></li>
+                        <li><a href="../../products/dsp/">处理器与DSP</a></li>
+                        <li><a href="../../products/rf/">射频与微波</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>解决方案</h3>
+                    <ul>
+                        <li><a href="../../solutions/bms/">BMS电池管理</a></li>
+                        <li><a href="../../solutions/cbm/">工业状态监测</a></li>
+                        <li><a href="../../solutions/weighing/">精密称重仪表</a></li>
+                        <li><a href="../../solutions/medical/">医疗监护方案</a></li>
+                        <li><a href="../../solutions/sdr/">软件定义无线电</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>技术支持</h3>
+                    <ul>
+                        <li><a href="../selection-guide/">选型指南</a></li>
+                        <li><a href="../application-notes/">应用笔记</a></li>
+                        <li><a href="../reference-designs/">参考设计</a></li>
+                        <li><a href="../troubleshooting/">故障排查</a></li>
+                        <li><a href="../fae-experts/">FAE专家</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 香港科学园</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:hk@elec-distributor.com">hk@elec-distributor.com</a></li>
+                        <li><i class="fas fa-phone"></i> WhatsApp: +86 15013702378</li>
+                        <li><i class="fas fa-comments"></i> WeChat: +86 18612518271</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 力通电子 (LiTong Group). ADI授权代理商. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>

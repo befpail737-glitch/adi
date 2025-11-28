@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>参考设计 - ADI代理商_授权一级ADI亚德诺代理_力通电子</title>
+    <meta name="description" content="ADI参考设计库，提供完整的电路设计方案、原理图、PCB布局和设计文件，涵盖电源管理、信号调理、通信等应用领域。">
+    <meta name="keywords" content="ADI参考设计, 电路设计, 原理图, PCB布局, 设计文件, 电路方案">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- 技术支持参考设计页面结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "参考设计",
+        "description": "ADI参考设计库，提供完整电路设计方案",
+        "author": {
+            "@type": "Organization",
+            "name": "力通电子"
+        },
+        "datePublished": "2023-10-15",
+        "dateModified": "2023-10-15",
+        "url": "https://adi.elec-distributor.com/support/reference-designs/",
+        "articleBody": "ADI参考设计库，提供完整的电路设计方案、原理图、PCB布局和设计文件...",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://adi.elec-distributor.com/support/reference-designs/"
+        },
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [{
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://adi.elec-distributor.com/"
+            }, {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "技术支持",
+                "item": "https://adi.elec-distributor.com/support/"
+            }, {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "参考设计",
+                "item": "https://adi.elec-distributor.com/support/reference-designs/"
+            }]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- 页眉 -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span class="contact-item">
+                        <i class="fas fa-phone"></i> WhatsApp: +86 15013702378
+                    </span>
+                    <span class="contact-item">
+                        <i class="fas fa-comments"></i> WeChat: +86 18612518271
+                    </span>
+                </div>
+                
+                <div class="language-switcher">
+                    <a href="/zh/support/reference-designs/" class="active">中文</a> | 
+                    <a href="/en/support/reference-designs/">English</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <h1>ADI Distributor</h1>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/">首页</a></li>
+                        <li><a href="/products/">产品中心</a></li>
+                        <li><a href="/solutions/">解决方案</a></li>
+                        <li><a href="/support/" class="active">技术支持</a></li>
+                        <li><a href="/news/">新闻中心</a></li>
+                        <li><a href="/about/">关于我们</a></li>
+                        <li><a href="/contact/">联系我们</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 面包屑导航 -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol>
+                    <li><a href="/">首页</a></li>
+                    <li><a href="/support/">技术支持</a></li>
+                    <li>参考设计</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- 参考设计页标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>参考设计</h1>
+            <p>完整的电路设计方案，包含原理图、PCB布局和设计文件</p>
+        </div>
+    </section>
+
+    <!-- 参考设计概述 -->
+    <section class="designs-overview">
+        <div class="container">
+            <div class="overview-content">
+                <div class="overview-text">
+                    <h2>参考设计概述</h2>
+                    <p>我们的参考设计库提供经过验证的完整电路解决方案，涵盖从简单的传感器接口到复杂的通信系统。每个参考设计都包含详细的原理图、PCB布局指南、材料清单(BOM)和设计说明，帮助您快速启动项目并缩短产品上市时间。</p>
+                    <p>所有参考设计都经过ADI工程师的充分验证，确保性能和可靠性，可直接用于产品开发或作为定制设计的基础。</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="/contact/" class="btn btn-primary">技术咨询</a>
+                        <a href="/support/" class="btn btn-secondary">更多支持</a>
+                    </div>
+                </div>
+                
+                <div class="overview-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-project-diagram"></i>
+                        <p>参考设计</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 参考设计分类 -->
+    <section class="designs-categories">
+        <div class="container">
+            <h2>参考设计分类</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h3>电源管理</h3>
+                    <p>LDO、DC-DC、电池管理设计</p>
+                    <a href="#power-designs">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>数据转换</h3>
+                    <p>ADC/DAC接口设计</p>
+                    <a href="#converters-designs">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>信号调理</h3>
+                    <p>放大器、滤波器设计</p>
+                    <a href="#sig-conditioning">查看详情</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <h3>通信接口</h3>
+                    <p>射频、接口电路设计</p>
+                    <a href="#comm-designs">查看详情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 电源管理参考设计 -->
+    <section id="power-designs" class="designs-section">
+        <div class="container">
+            <h2><i class="fas fa-battery-full"></i> 电源管理参考设计</h2>
+            <div class="designs-list">
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="power/lt86102-high-efficiency/">LT86102高效率降压转换器</a></h3>
+                        <span class="design-type">电源设计</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-bolt"></i>
+                                <p>电源电路</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于LT86102的高效率同步降压转换器设计，效率>95%，支持3V-42V输入，输出3.3V/2A。</p>
+                            <ul class="design-features">
+                                <li>峰值电流模式控制</li>
+                                <li>超低静态电流</li>
+                                <li>良好的瞬态响应</li>
+                                <li>紧凑的解决方案尺寸</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="power/lt3045-negative-lab/">LT3045负电压LDO设计</a></h3>
+                        <span class="design-type">线性稳压</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-battery-half"></i>
+                                <p>LDO电路</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于LT3045的超低噪声负电压LDO设计，用于精密模拟电路供电，噪声<10μVrms。</p>
+                            <ul class="design-features">
+                                <li>超低噪声性能</li>
+                                <li>高PSRR特性</li>
+                                <li>宽输入电压范围</li>
+                                <li>高精度输出</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="power/lt8609a-automotive/">LT8609A汽车电源设计</a></h3>
+                        <span class="design-type">汽车电源</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-car"></i>
+                                <p>汽车电源</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>面向汽车应用的降压转换器设计，符合AEC-Q100标准，支持4.5V-60V输入，内置保护功能。</p>
+                            <ul class="design-features">
+                                <li>汽车级可靠性</li>
+                                <li>宽输入电压范围</li>
+                                <li>内置保护机制</li>
+                                <li>小型解决方案</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据转换参考设计 -->
+    <section id="converters-designs" class="designs-section">
+        <div class="container">
+            <h2><i class="fas fa-wave-square"></i> 数据转换参考设计</h2>
+            <div class="designs-list">
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="converters/ad7606-data-acquisition/">AD7606数据采集系统</a></h3>
+                        <span class="design-type">数据采集</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-wave-square"></i>
+                                <p>数据采集</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于AD7606的8通道同步采样数据采集系统，16位分辨率，支持±10V/±5V/±2.5V输入范围。</p>
+                            <ul class="design-features">
+                                <li>同步采样能力</li>
+                                <li>内置采样保持</li>
+                                <li>过压保护</li>
+                                <li>串行/并行接口</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="converters/ad7124-24-bit-bridge/">AD7124称重传感器接口</a></h3>
+                        <span class="design-type">传感器接口</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-weight"></i>
+                                <p>传感器接口</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于AD7124的高精度称重传感器接口设计，24位分辨率，内置PGA和基准源。</p>
+                            <ul class="design-features">
+                                <li>高分辨率测量</li>
+                                <li>低噪声性能</li>
+                                <li>内置PGA</li>
+                                <li>校准功能</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="converters/ad9288-high-speed/">AD9288高速ADC系统</a></h3>
+                        <span class="design-type">高速转换</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <p>高速ADC</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于AD9288的双通道高速ADC设计，10位分辨率，最高32MSPS采样率，适用于通信应用。</p>
+                            <ul class="design-features">
+                                <li>双通道同步采样</li>
+                                <li>高采样率</li>
+                                <li>小尺寸封装</li>
+                                <li>低功耗设计</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 信号调理参考设计 -->
+    <section id="sig-conditioning" class="designs-section">
+        <div class="container">
+            <h2><i class="fas fa-bolt"></i> 信号调理参考设计</h2>
+            <div class="designs-list">
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="sig-conditioning/ad620-instrumentation/">AD620仪表放大器电路</a></h3>
+                        <span class="design-type">精密放大</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-microscope"></i>
+                                <p>仪表放大器</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于AD620的高精度仪表放大器设计，适用于传感器信号放大，具有高共模抑制比。</p>
+                            <ul class="design-features">
+                                <li>高共模抑制比</li>
+                                <li>低失调电压</li>
+                                <li>易增益设置</li>
+                                <li>低功耗特性</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="sig-conditioning/ada4897-high-speed/">ADA4897高速放大器</a></h3>
+                        <span class="design-type">高速放大</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-bolt"></i>
+                                <p>高速放大器</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于ADA4897的高速放大器设计，适用于视频和通信信号处理，具有高转换速率。</p>
+                            <ul class="design-features">
+                                <li>高转换速率</li>
+                                <li>大信号带宽</li>
+                                <li>低失真特性</li>
+                                <li>节省空间</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="sig-conditioning/ad8236-rrio-amp/">AD8236轨到轨放大器</a></h3>
+                        <span class="design-type">通用放大</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-arrows-alt-h"></i>
+                                <p>轨到轨放大器</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于AD8236的单电源轨到轨放大器设计，适用于电池供电系统，具有低功耗特性。</p>
+                            <ul class="design-features">
+                                <li>轨到轨输入输出</li>
+                                <li>单电源操作</li>
+                                <li>低功耗设计</li>
+                                <li>小封装尺寸</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 通信接口参考设计 -->
+    <section id="comm-designs" class="designs-section">
+        <div class="container">
+            <h2><i class="fas fa-satellite"></i> 通信接口参考设计</h2>
+            <div class="designs-list">
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="comm/ad9361-sdr/">AD9361软件定义无线电</a></h3>
+                        <span class="design-type">射频收发</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-satellite"></i>
+                                <p>SDR系统</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于AD9361的完整软件定义无线电系统，覆盖70MHz-6GHz频段，支持多种通信标准。</p>
+                            <ul class="design-features">
+                                <li>宽频带覆盖</li>
+                                <li>集成度高</li>
+                                <li>软件可配置</li>
+                                <li>低功耗设计</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="comm/ltc5548-downconverter/">LTC5548混频器设计</a></h3>
+                        <span class="design-type">射频混频</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-exchange-alt"></i>
+                                <p>射频混频器</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于LTC5548的高线性度混频器设计，适用于无线基础设施和测试设备。</p>
+                            <ul class="design-features">
+                                <li>高IIP3性能</li>
+                                <li>宽频带操作</li>
+                                <li>低LO泄漏</li>
+                                <li>小尺寸解决方案</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="design-item">
+                    <div class="design-header">
+                        <h3><a href="comm/adl5356-upconverter/">ADL5356上变频器</a></h3>
+                        <span class="design-type">射频上变频</span>
+                    </div>
+                    <div class="design-content">
+                        <div class="design-image">
+                            <div class="placeholder-image">
+                                <i class="fas fa-arrow-up"></i>
+                                <p>上变频器</p>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <p>基于ADL5356的射频上变频器设计，适用于蜂窝基站和通信测试设备。</p>
+                            <ul class="design-features">
+                                <li>高输出功率</li>
+                                <li>低互调失真</li>
+                                <li>宽带操作</li>
+                                <li>高集成度</li>
+                            </ul>
+                            <div class="design-download">
+                                <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> 下载设计文件</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 设计资源 -->
+    <section class="design-resources">
+        <div class="container">
+            <h2><i class="fas fa-cogs"></i> 设计资源</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>设计指南</h3>
+                    <p>详细的电路设计指南和最佳实践文档</p>
+                    <a href="/support/docs/design-guidelines.pdf" class="btn btn-secondary">下载</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>开发工具</h3>
+                    <p>电路仿真和PCB设计工具推荐</p>
+                    <a href="/support/tools/" class="btn btn-secondary">访问工具</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>应用笔记</h3>
+                    <p>与参考设计相关的应用文档</p>
+                    <a href="../application-notes/" class="btn btn-secondary">查看文档</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>评估板</h3>
+                    <p>配套评估板和开发套件</p>
+                    <a href="/products/" class="btn btn-secondary">查看产品</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技术支持 -->
+    <section class="tech-support">
+        <div class="container">
+            <div class="support-content">
+                <div class="support-text">
+                    <h2>参考设计技术支持</h2>
+                    <p>需要针对特定参考设计的技术支持或定制化设计服务？我们的FAE团队可为您提供专业的技术指导和电路优化建议。</p>
+                    <ul>
+                        <li>电路设计评审</li>
+                        <li>性能优化指导</li>
+                        <li>PCB布局建议</li>
+                        <li>调试技术支持</li>
+                    </ul>
+                    <a href="/contact/" class="btn btn-primary">联系技术支持</a>
+                </div>
+                
+                <div class="support-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-user-tie"></i>
+                        <p>FAE专家</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>产品中心</h3>
+                    <ul>
+                        <li><a href="../../products/adc/">模数转换器 (ADC)</a></li>
+                        <li><a href="../../products/dac/">数模转换器 (DAC)</a></li>
+                        <li><a href="../../products/amplifiers/">放大器与线性产品</a></li>
+                        <li><a href="../../products/power/">电源管理</a></li>
+                        <li><a href="../../products/dsp/">处理器与DSP</a></li>
+                        <li><a href="../../products/rf/">射频与微波</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>解决方案</h3>
+                    <ul>
+                        <li><a href="../../solutions/bms/">BMS电池管理</a></li>
+                        <li><a href="../../solutions/cbm/">工业状态监测</a></li>
+                        <li><a href="../../solutions/weighing/">精密称重仪表</a></li>
+                        <li><a href="../../solutions/medical/">医疗监护方案</a></li>
+                        <li><a href="../../solutions/sdr/">软件定义无线电</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>技术支持</h3>
+                    <ul>
+                        <li><a href="../selection-guide/">选型指南</a></li>
+                        <li><a href="../application-notes/">应用笔记</a></li>
+                        <li><a href="../reference-designs/">参考设计</a></li>
+                        <li><a href="../troubleshooting/">故障排查</a></li>
+                        <li><a href="../fae-experts/">FAE专家</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 香港科学园</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:hk@elec-distributor.com">hk@elec-distributor.com</a></li>
+                        <li><i class="fas fa-phone"></i> WhatsApp: +86 15013702378</li>
+                        <li><i class="fas fa-comments"></i> WeChat: +86 18612518271</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 力通电子 (LiTong Group). ADI授权代理商. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+</body>
+</html>
