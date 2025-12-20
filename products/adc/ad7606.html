@@ -365,17 +365,68 @@
                     <p>引脚兼容，采样率更高</p>
                     <a href="/products/adc/ad7606b/" class="related-link">查看详情</a>
                 </div>
-                
+
                 <div class="related-item">
                     <h3>AD7616</h3>
                     <p>16位，16通道ADC</p>
                     <a href="/products/adc/ad7616/" class="related-link">查看详情</a>
                 </div>
-                
+
                 <div class="related-item">
                     <h3>ADUM5240</h3>
                     <p>隔离式DC-DC转换器</p>
                     <a href="/products/power/adum5240/" class="related-link">查看详情</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ模块 -->
+        <section class="product-faq">
+            <h2>常见问题</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>AD7606与AD7606B有什么区别？</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AD7606B是AD7606的升级版本，主要区别在于采样率更高，可达到250kSPS，而AD7606最大采样率为200kSPS。此外，AD7606B在某些性能指标上有所优化，但两者完全引脚兼容，可以无缝替换。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>AD7606是否支持多片级联？</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>是的，AD7606支持多片级联以实现更多通道的同步采样。通过共享CONVST信号，可以实现多片器件的同步采样。在级联系统中，需要特别注意时序设计和驱动能力。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>AD7606的过压保护特性如何工作？</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AD7606具有独特的过压保护功能，模拟输入端可承受±12.6V的电压（超过电源轨），这可以防止因输入信号超过预期范围而损坏器件。当输入超过正常范围时，器件会自动箝位，保护内部电路。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>如何为AD7606设计抗混叠滤波器？</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>由于AD7606内部集成了采样保持放大器，抗混叠滤波器设计相对简单。通常采用8阶贝塞尔滤波器，截止频率设置为采样率的0.4倍左右。对于电力继保等应用，需要根据具体需求选择滤波器阶数和类型。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>AD7606在电力继保应用中的优势是什么？</h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>AD7606在电力继保应用中具有显著优势：8通道同步采样确保了多相电力系统的精确测量；内置过压保护提高了系统可靠性；高精度（16位无失码）和高线性度满足了继保的精度要求；低功耗设计有助于系统散热。</p>
+                    </div>
                 </div>
             </div>
         </section>
