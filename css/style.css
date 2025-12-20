@@ -1,29 +1,29 @@
 /*
- * ADI代理网站主样式表
- * 现代化极简主义设计，遵循科技蓝配色方案
+ * ADI Distributor Main Stylesheet
+ * Modern minimalist design, following technology blue color scheme
  */
 
-/* CSS变量定义 */
+/* CSS variable definitions */
 :root {
-    /* 主色调 */
-    --primary-color: #0072ce;        /* 科技蓝 */
-    --primary-dark: #0059a3;         /* 深科技蓝 */
-    --primary-light: #e6f0fa;        /* 浅科技蓝 */
+    /* Primary colors */
+    --primary-color: #0072ce;        /* Technology blue */
+    --primary-dark: #0059a3;         /* Dark technology blue */
+    --primary-light: #e6f0fa;        /* Light technology blue */
 
-    /* 辅助色 */
-    --secondary-color: #f8f9fa;      /* 中性灰背景 */
-    --accent-color: #ff6b35;         /* 醒目橙色(CTA) */
-    --accent-hover: #e55a2a;         /* 橙色悬停 */
+    /* Secondary colors */
+    --secondary-color: #f8f9fa;      /* Neutral gray background */
+    --accent-color: #ff6b35;         /* Attention color (CTA) */
+    --accent-hover: #e55a2a;         /* Hover color */
 
-    /* 中性色 */
-    --neutral-dark: #1e293b;         /* 深灰 */
-    --neutral-medium: #64748b;       /* 中灰 */
-    --neutral-light: #cbd5e1;        /* 浅灰 */
-    --neutral-xlight: #f1f5f9;       /* 超浅灰 */
-    --white: #ffffff;                /* 白色 */
-    --black: #000000;                /* 黑色 */
+    /* Neutral colors */
+    --neutral-dark: #1e293b;         /* Dark gray */
+    --neutral-medium: #64748b;       /* Medium gray */
+    --neutral-light: #cbd5e1;        /* Light gray */
+    --neutral-xlight: #f1f5f9;       /* Extra light gray */
+    --white: #ffffff;                /* White */
+    --black: #000000;                /* Black */
 
-    /* 间距系统 */
+    /* Spacing system */
     --spacing-xs: 0.25rem;           /* 4px */
     --spacing-sm: 0.5rem;            /* 8px */
     --spacing-md: 1rem;              /* 16px */
@@ -32,7 +32,7 @@
     --spacing-xxl: 3rem;             /* 48px */
     --spacing-xxxl: 4rem;            /* 64px */
 
-    /* 字体系统 */
+    /* Font system */
     --font-family: 'Inter', 'Helvetica Neue', Arial, 'Microsoft YaHei', sans-serif;
     --font-size-xs: 0.75rem;         /* 12px */
     --font-size-sm: 0.875rem;        /* 14px */
@@ -44,32 +44,32 @@
     --font-size-4xl: 2.25rem;        /* 36px */
     --font-size-5xl: 3rem;           /* 48px */
 
-    /* 字重 */
+    /* Font weights */
     --font-weight-normal: 400;
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
 
-    /* 圆角系统 */
-    --radius-sm: 4px;                /* 小圆角 */
-    --radius-md: 8px;                /* 中圆角 */
-    --radius-lg: 12px;               /* 大圆角 */
-    --radius-xl: 16px;               /* 超大圆角 */
+    /* Border radius system */
+    --radius-sm: 4px;                /* Small radius */
+    --radius-md: 8px;                /* Medium radius */
+    --radius-lg: 12px;               /* Large radius */
+    --radius-xl: 16px;               /* Extra large radius */
 
-    /* 阴影系统 */
+    /* Shadow system */
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
     --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
     --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
     --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
 
-    /* 断点 */
+    /* Breakpoints */
     --breakpoint-sm: 576px;
     --breakpoint-md: 768px;
     --breakpoint-lg: 992px;
     --breakpoint-xl: 1200px;
     --breakpoint-xxl: 1400px;
 
-    /* 动画 */
+    /* Animations */
     --transition-fast: 0.15s ease;
     --transition-normal: 0.3s ease;
     --transition-slow: 0.5s ease;
@@ -205,7 +205,7 @@ a:hover {
     }
 }
 
-/* Flexbox 工具类 */
+/* Flexbox utility classes */
 .flex {
     display: flex;
 }
@@ -1584,7 +1584,7 @@ button::-moz-focus-inner {
     box-shadow: 0 0 0 3px rgba(0, 114, 206, 0.3);
 }
 
-/* FAQ模块样式 */
+/* FAQ module styles */
 .product-faq {
     background-color: var(--white);
     padding: var(--spacing-xxl) var(--spacing-md);
@@ -1677,7 +1677,7 @@ button::-moz-focus-inner {
     transform: rotate(180deg);
 }
 
-/* 响应式FAQ样式 */
+/* Responsive FAQ styles */
 @media (max-width: 768px) {
     .product-faq {
         padding: var(--spacing-xl) var(--spacing-md);

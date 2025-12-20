@@ -1,10 +1,10 @@
 /*
- * ADI代理网站主JavaScript文件
- * 现代化交互功能，包括悬停效果、导航、动画等
+ * ADI Distributor Main JavaScript File
+ * Modern interactive features, including hover effects, navigation, animations, etc.
  */
 
 document.addEventListener('DOMContentLoaded', function() {
-    // 初始化所有功能
+    // Initialize all features
     initMobileMenu();
     initSmoothScrolling();
     initStickyHeader();
@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initFAQAccordion();
 });
 
-// 移动端菜单切换
+// Mobile menu toggle
 function initMobileMenu() {
     const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
     const mainNav = document.querySelector('.main-nav ul');
@@ -29,26 +29,26 @@ function initMobileMenu() {
             mainNav.classList.toggle('show');
             mobileMenuToggle.setAttribute('aria-expanded', !isExpanded);
 
-            // 更新图标
+            // Update icon
             const icon = mobileMenuToggle.querySelector('i');
             if (mainNav.classList.contains('show')) {
                 icon.classList.remove('fa-bars');
                 icon.classList.add('fa-times');
-                mobileMenuToggle.setAttribute('aria-label', '关闭菜单');
+                mobileMenuToggle.setAttribute('aria-label', 'Close menu');
             } else {
                 icon.classList.remove('fa-times');
                 icon.classList.add('fa-bars');
-                mobileMenuToggle.setAttribute('aria-label', '打开菜单');
+                mobileMenuToggle.setAttribute('aria-label', 'Open menu');
             }
         });
 
-        // 初始化按钮状态
+        // Initialize button state
         mobileMenuToggle.setAttribute('aria-expanded', 'false');
-        mobileMenuToggle.setAttribute('aria-label', '打开菜单');
+        mobileMenuToggle.setAttribute('aria-label', 'Open menu');
     }
 }
 
-// 平滑滚动到锚点
+// Smooth scroll to anchor points
 function initSmoothScrolling() {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
@@ -72,7 +72,7 @@ function initSmoothScrolling() {
     });
 }
 
-// 固定导航栏效果（现代化版本）
+// Sticky header effect (modern version)
 function initStickyHeader() {
     const header = document.querySelector('.header');
     let isScrolling = false;
@@ -92,7 +92,7 @@ function initStickyHeader() {
     }, 100));
 }
 
-// 卡片悬停效果（现代化版本）
+// Card hover effects (modern version)
 function initCardHoverEffects() {
     const cards = document.querySelectorAll('.advantage-card, .product-category, .solution-card, .news-card');
 
@@ -107,7 +107,7 @@ function initCardHoverEffects() {
     });
 }
 
-// 表单处理功能
+// Form handling function
 function initFormHandling() {
     const contactForms = document.querySelectorAll('form');
 
@@ -119,24 +119,24 @@ function initFormHandling() {
             if (submitBtn) {
                 const originalText = submitBtn.textContent;
                 submitBtn.disabled = true;
-                submitBtn.textContent = '提交中...';
+                submitBtn.textContent = 'Submitting...';
                 submitBtn.classList.add('btn-loading');
 
-                // 模拟表单提交
+                // Simulate form submission
                 setTimeout(() => {
                     submitBtn.disabled = false;
                     submitBtn.textContent = originalText;
                     submitBtn.classList.remove('btn-loading');
 
-                    // 显示成功消息
-                    showMessage('表单提交成功！我们会尽快与您联系。', 'success');
+                    // Show success message
+                    showMessage('Form submitted successfully! We will contact you soon.', 'success');
                 }, 2000);
             }
         });
     });
 }
 
-// 图片懒加载功能 - 性能优化版本
+// Image lazy loading function - Performance optimization version
 function initLazyLoading() {
     const images = document.querySelectorAll('img[data-src]');
 
@@ -146,7 +146,7 @@ function initLazyLoading() {
                 if (entry.isIntersecting) {
                     const img = entry.target;
 
-                    // 预加载图片以避免闪烁
+                    // Preload image to avoid flickering
                     const newImg = new Image();
                     newImg.onload = function() {
                         img.src = img.dataset.src;
@@ -159,7 +159,7 @@ function initLazyLoading() {
                 }
             });
         }, {
-            // 增加上下文以提前加载
+            // Add context to preload earlier
             rootMargin: '50px 0px'
         });
 
@@ -167,7 +167,7 @@ function initLazyLoading() {
             imageObserver.observe(img);
         });
     } else {
-        // 降级处理：直接加载图片
+        // Fallback: directly load images
         images.forEach(img => {
             img.src = img.dataset.src;
             img.removeAttribute('data-src');
@@ -175,15 +175,15 @@ function initLazyLoading() {
     }
 }
 
-// 返回顶部按钮
+// Back to top button
 function initBackToTop() {
-    // 创建返回顶部按钮
+    // Create back to top button
     const backToTopButton = document.createElement('button');
     backToTopButton.innerHTML = '<i class="fas fa-arrow-up"></i>';
     backToTopButton.className = 'back-to-top';
-    backToTopButton.setAttribute('aria-label', '返回顶部');
+    backToTopButton.setAttribute('aria-label', 'Back to top');
 
-    // 添加样式
+    // Add styles
     const style = document.createElement('style');
     style.textContent = `
         .back-to-top {
@@ -227,7 +227,7 @@ function initBackToTop() {
         });
     });
 
-    // 监听滚动显示/隐藏按钮
+    // Listen to scroll to show/hide button
     window.addEventListener('scroll', Util.throttle(() => {
         if (window.scrollY > 400) {
             backToTopButton.style.display = 'flex';
@@ -237,7 +237,7 @@ function initBackToTop() {
     }, 100));
 }
 
-// 滚动动画效果
+// Scroll animation effects
 function initScrollAnimations() {
     const fadeElements = document.querySelectorAll('.fade-on-scroll, .advantage-card, .product-category, .solution-card, .news-card');
 
@@ -260,14 +260,14 @@ function initScrollAnimations() {
             el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
             setTimeout(() => {
                 observer.observe(el);
-            }, index * 100); // 依次延迟显示
+            }, index * 100); // Sequentially delay display
         });
     }
 }
 
-// 主题切换功能（可选）
+// Theme toggle function (optional)
 function initThemeToggle() {
-    // 未来可扩展主题切换功能
+    // Future expansion: theme toggle functionality
     const themeToggle = document.getElementById('theme-toggle');
     if (themeToggle) {
         themeToggle.addEventListener('click', function() {
@@ -276,16 +276,16 @@ function initThemeToggle() {
     }
 }
 
-// 消息提示功能
+// Message notification function
 function showMessage(message, type = 'info') {
-    // 创建消息元素
+    // Create message element
     const messageEl = document.createElement('div');
     messageEl.className = `message message-${type}`;
     messageEl.textContent = message;
     messageEl.setAttribute('role', 'alert');
     messageEl.setAttribute('aria-live', 'polite');
 
-    // 添加样式
+    // Add styles
     const style = document.createElement('style');
     style.textContent = `
         .message {
@@ -322,12 +322,12 @@ function showMessage(message, type = 'info') {
 
     document.body.appendChild(messageEl);
 
-    // 显示消息
+    // Show message
     setTimeout(() => {
         messageEl.classList.add('show');
     }, 10);
 
-    // 自动隐藏
+    // Auto hide
     setTimeout(() => {
         messageEl.classList.remove('show');
         setTimeout(() => {
@@ -336,21 +336,21 @@ function showMessage(message, type = 'info') {
     }, 3000);
 }
 
-// 键盘导航增强
+// Keyboard navigation enhancement
 function initKeyboardNavigation() {
-    // 为所有可点击元素添加键盘事件
+    // Add keyboard events to all clickable elements
     document.addEventListener('keydown', function(e) {
-        // 检查是否按下Enter或Space键
+        // Check if Enter or Space key is pressed
         if (e.key === 'Enter' || e.key === ' ') {
             const target = e.target;
 
-            // 如果目标是链接或按钮，阻止默认行为并模拟点击
+            // If target is a link or button, prevent default and simulate click
             if (target.tagName && (target.tagName === 'A' || target.tagName === 'BUTTON')) {
                 e.preventDefault();
                 if (typeof target.click === 'function') {
                     target.click();
                 } else {
-                    // 降级处理：触发click事件
+                    // Fallback: trigger click event
                     const event = document.createEvent('MouseEvents');
                     event.initEvent('click', true, true);
                     target.dispatchEvent(event);
@@ -359,7 +359,7 @@ function initKeyboardNavigation() {
         }
     });
 
-    // 为导航菜单添加键盘支持
+    // Add keyboard support for navigation menu
     const navLinks = document.querySelectorAll('.main-nav a');
     if (navLinks.length > 0) {
         for (let i = 0; i < navLinks.length; i++) {
@@ -405,9 +405,9 @@ function initKeyboardNavigation() {
     }
 }
 
-// 工具函数
+// Utility functions
 const Util = {
-    // 防抖函数
+    // Debounce function
     debounce: function(func, wait, immediate) {
         let timeout;
         return function() {
@@ -423,7 +423,7 @@ const Util = {
         };
     },
 
-    // 节流函数
+    // Throttle function
     throttle: function(func, limit) {
         let inThrottle;
         return function() {
@@ -438,7 +438,7 @@ const Util = {
     }
 };
 
-// 搜索功能（如果需要）
+// Search function (if needed)
 function initSearch() {
     const searchInput = document.getElementById('search-input');
     if (!searchInput) return;
@@ -447,21 +447,21 @@ function initSearch() {
     searchInput.addEventListener('input', Util.debounce(function() {
         const searchTerm = this.value.trim();
         if (searchTerm.length >= 2) {
-            // 这里可以实现搜索功能
-            console.log('搜索:', searchTerm);
+            // Here you can implement search functionality
+            console.log('Search:', searchTerm);
         }
     }, 300));
 }
 
-// 检测WebP支持
+// Detect WebP support
 function checkWebPSupport() {
-    // 确保浏览器支持Image构造函数
+    // Ensure browser supports Image constructor
     if (typeof Image === 'undefined') {
         document.body.classList.add('webp-not-support');
         return;
     }
 
-    // 检查是否用户偏好减少动画
+    // Check if user prefers reduced motion
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         document.body.classList.add('reduce-motion');
     }
@@ -478,9 +478,9 @@ function checkWebPSupport() {
     webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
 }
 
-// 字体加载优化
+// Font loading optimization
 function initFontLoading() {
-    // 添加字体加载类以避免FOIT
+    // Add font loading class to avoid FOIT
     const fontObserver = document.createElement('link');
     fontObserver.rel = 'preload';
     fontObserver.as = 'font';
@@ -489,10 +489,10 @@ function initFontLoading() {
     fontObserver.crossOrigin = 'anonymous';
     document.head.appendChild(fontObserver);
 
-    // 添加字体加载完成的处理
+    // Add font loading completion handling
     document.body.classList.add('fonts-loading');
 
-    // 简单的字体加载检测
+    // Simple font loading detection
     const checkFonts = setInterval(() => {
         if (window.document && document.fonts && document.fonts.ready) {
             document.fonts.ready.then(() => {
@@ -500,51 +500,51 @@ function initFontLoading() {
                 document.body.classList.add('fonts-loaded');
                 clearInterval(checkFonts);
             }).catch(() => {
-                // 如果字体加载失败，也移除加载类
+                // If font loading fails, also remove loading class
                 document.body.classList.remove('fonts-loading');
                 document.body.classList.add('fonts-loaded');
                 clearInterval(checkFonts);
             });
         } else {
-            // 如果浏览器不支持Font Loading API，则等待一段时间后移除加载类
+            // If browser doesn't support Font Loading API, wait a while then remove loading class
             setTimeout(() => {
                 document.body.classList.remove('fonts-loading');
                 document.body.classList.add('fonts-loaded');
-            }, 2000); // 2秒后假定字体加载完成
+            }, 2000); // Assume font loading completed after 2 seconds
             clearInterval(checkFonts);
         }
     }, 100);
 }
 
-// 页面加载和切换过渡效果
+// Page loading and transition effects
 function initPageTransitions() {
-    // 页面加载过渡
+    // Page loading transition
     window.addEventListener('beforeunload', function() {
         document.body.classList.add('page-loading');
     });
 
-    // 监听链接点击，实现平滑过渡
+    // Listen to link clicks to implement smooth transitions
     document.querySelectorAll('a[href^="/"], a[href^="index.html"]').forEach(link => {
         link.addEventListener('click', function(e) {
             e.preventDefault();
 
-            // 添加过渡类
+            // Add transition class
             document.body.classList.add('page-loading');
 
-            // 延迟跳转以显示过渡效果
+            // Delay navigation to show transition effect
             setTimeout(() => {
                 window.location.href = this.href;
             }, 300);
         });
     });
 
-    // 页面显示效果
+    // Page display effect
     window.addEventListener('pageshow', function() {
         document.body.classList.remove('page-loading');
     });
 }
 
-// FAQ模块交互功能
+// FAQ module interaction function
 function initFAQAccordion() {
     const faqQuestions = document.querySelectorAll('.faq-question h3');
 
@@ -553,11 +553,11 @@ function initFAQAccordion() {
             const faqItem = this.closest('.faq-item');
             const isOpen = faqItem.classList.contains('open');
 
-            // 如果当前是展开状态，则收起
+            // If currently expanded, collapse
             if (isOpen) {
                 faqItem.classList.remove('open');
             } else {
-                // 否则展开当前项，同时收起其他项
+                // Otherwise expand current item and collapse others
                 const allFaqItems = document.querySelectorAll('.faq-item');
                 allFaqItems.forEach(item => item.classList.remove('open'));
                 faqItem.classList.add('open');
@@ -566,19 +566,19 @@ function initFAQAccordion() {
     });
 }
 
-// 页面加载完成后的额外初始化
+// Additional initialization after page load
 window.addEventListener('load', function() {
     initSearch();
 
-    // 添加页面加载完成的事件
+    // Add page load completion event
     document.body.classList.add('loaded');
 
-    // 检测WebP支持
+    // Detect WebP support
     checkWebPSupport();
 
-    // 初始化字体加载优化
+    // Initialize font loading optimization
     initFontLoading();
 
-    // 初始化页面过渡
+    // Initialize page transitions
     initPageTransitions();
 });
