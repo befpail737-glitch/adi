@@ -581,4 +581,147 @@ window.addEventListener('load', function() {
 
     // Initialize page transitions
     initPageTransitions();
+
+    // Initialize image optimization features
+    initImageOptimization();
 });
+
+// 图片优化功能
+function initImageOptimization() {
+    // 检查并设置WebP支持
+    checkWebPSupport();
+
+    // 初始化懒加载
+    initLazyLoading();
+
+    // 预加载关键图片
+    preloadCriticalImages();
+}
+
+// 检测WebP支持
+function checkWebPSupport() {
+    const webP = new Image();
+    webP.onload = webP.onerror = function () {
+        const hasSupport = (webP.height === 2);
+        if (hasSupport) {
+            document.documentElement.classList.add('webp-support');
+        } else {
+            document.documentElement.classList.add('webp-not-support');
+        }
+    };
+    webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
+}
+
+// 图片懒加载功能
+function initLazyLoading() {
+    const images = document.querySelectorAll('img[data-src]');
+
+    if ('IntersectionObserver' in window) {
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+
+                    // 保存原始src
+                    const originalSrc = img.src;
+
+                    // 设置加载状态
+                    img.classList.add('loading');
+
+                    // 预加载图片
+                    const newImg = new Image();
+                    newImg.onload = function() {
+                        // 替换为实际图片
+                        img.src = img.dataset.src;
+                        img.removeAttribute('data-src');
+                        img.classList.remove('loading');
+                        img.classList.add('loaded');
+
+                        // 触发自定义事件
+                        img.dispatchEvent(new CustomEvent('imageLoaded', {
+                            detail: { success: true, originalSrc: originalSrc }
+                        }));
+
+                        // 停止观察此元素
+                        imageObserver.unobserve(img);
+                    };
+
+                    newImg.onerror = function() {
+                        // 如果加载失败，使用占位图片
+                        img.src = '/images/placeholders/image-error.svg';
+                        img.classList.remove('loading');
+                        img.classList.add('error');
+
+                        // 触发自定义事件
+                        img.dispatchEvent(new CustomEvent('imageLoaded', {
+                            detail: { success: false, originalSrc: originalSrc }
+                        }));
+
+                        // 停止观察此元素
+                        imageObserver.unobserve(img);
+                    };
+
+                    newImg.src = img.dataset.src;
+                }
+            });
+        }, {
+            rootMargin: '100px 0px 100px 0px' // 提前100px开始加载
+        });
+
+        images.forEach(img => {
+            imageObserver.observe(img);
+        });
+    } else {
+        // 降级处理：直接加载所有图片
+        images.forEach(img => {
+            img.src = img.dataset.src;
+            img.removeAttribute('data-src');
+        });
+    }
+}
+
+// 预加载关键图片
+function preloadCriticalImages() {
+    const criticalImages = [
+        '/images/placeholders/adi-logo.svg',
+        '/images/placeholders/product-placeholder.svg',
+        '/images/placeholders/tech-diagram.svg'
+    ];
+
+    criticalImages.forEach(src => {
+        const img = new Image();
+        img.src = src;
+    });
+}
+
+// 响应式图片助手
+function getResponsiveImageSrc(basename, options = {}) {
+    const defaults = {
+        format: 'auto',
+        width: null,
+        quality: null
+    };
+
+    const opts = { ...defaults, ...options };
+    const devicePixelRatio = window.devicePixelRatio || 1;
+
+    // 构建响应式图片URL
+    let url = `/images/products/${basename}`;
+
+    if (opts.width) {
+        url += `-${opts.width}w`;
+    }
+
+    if (devicePixelRatio > 1.5) {
+        url += `@${Math.round(devicePixelRatio)}x`;
+    }
+
+    // 根据浏览器支持决定格式
+    if (opts.format === 'auto') {
+        url += '.jpg'; // 默认格式
+    } else {
+        url += `.${opts.format}`;
+    }
+
+    return url;
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f0f0f0"/>
+  <rect x="50" y="50" width="300" height="200" fill="#e6f0fa" stroke="#0072ce" stroke-width="2" rx="10"/>
+  <text x="200" y="120" font-family="Arial, sans-serif" font-size="20" fill="#0033A0" text-anchor="middle">Power Management</text>
+  <text x="200" y="150" font-family="Arial, sans-serif" font-size="16" fill="#0033A0" text-anchor="middle">Power Solution</text>
+  <rect x="100" y="180" width="200" height="50" fill="#0072ce" rx="5"/>
+  <text x="200" y="210" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle">LDO/DC-DC Converter</text>
+  <circle cx="50" cy="50" r="15" fill="#00A651"/>
+  <text x="65" y="55" font-family="Arial, sans-serif" font-size="12" fill="#333">Verified</text>
+</svg>

@@ -205,6 +205,209 @@ a:hover {
     }
 }
 
+/* 现代化模块化网格布局 */
+.modern-grid {
+    display: grid;
+    gap: var(--spacing-xl);
+    width: 100%;
+    max-width: var(--breakpoint-xl);
+    margin: 0 auto;
+    padding: var(--spacing-lg) var(--spacing-md);
+}
+
+/* 通用模块卡片样式 */
+.modern-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+    border: 1px solid var(--neutral-light);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+}
+
+.modern-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--primary-light);
+}
+
+.modern-card-header {
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--neutral-light);
+}
+
+.modern-card-body {
+    padding: var(--spacing-lg);
+    flex-grow: 1;
+}
+
+.modern-card-footer {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-top: 1px solid var(--neutral-light);
+    background-color: var(--secondary-color);
+}
+
+.modern-card-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-light);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.modern-card-icon i {
+    font-size: var(--font-size-2xl);
+    color: var(--primary-color);
+}
+
+.modern-card-title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--neutral-dark);
+    margin: 0 0 var(--spacing-md) 0;
+}
+
+.modern-card-description {
+    color: var(--neutral-medium);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 2列网格布局 */
+.grid-2-col {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* 3列网格布局 */
+.grid-3-col {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* 4列网格布局 */
+.grid-4-col {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* 产品类别专用网格 */
+.product-category-large {
+    background: var(--white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+    border: 1px solid var(--neutral-light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    min-height: 350px;
+}
+
+.product-category-large .icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-light);
+    border-radius: 50%;
+    margin-bottom: var(--spacing-lg);
+    font-size: var(--font-size-3xl);
+    color: var(--primary-color);
+}
+
+.product-category-large:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--primary-light);
+}
+
+.product-category-large h2 {
+    font-size: var(--font-size-xl);
+    color: var(--neutral-dark);
+    margin-bottom: var(--spacing-md);
+}
+
+.product-category-large p {
+    color: var(--neutral-medium);
+    margin-bottom: var(--spacing-lg);
+    flex-grow: 1;
+}
+
+.view-more {
+    display: inline-flex;
+    align-items: center;
+    color: var(--primary-color);
+    font-weight: var(--font-weight-semibold);
+    text-decoration: none;
+    transition: all var(--transition-normal);
+}
+
+.view-more:hover {
+    color: var(--primary-dark);
+    transform: translateX(5px);
+}
+
+/* 响应式网格断点 */
+@media (max-width: 1200px) {
+    .grid-4-col, .modern-grid.grid-4-col {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .grid-3-col, .modern-grid.grid-3-col,
+    .grid-4-col, .modern-grid.grid-4-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-category-large, .modern-card {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .modern-grid {
+        padding: var(--spacing-md) var(--spacing-sm);
+        gap: var(--spacing-lg);
+    }
+
+    .grid-2-col, .modern-grid.grid-2-col,
+    .grid-3-col, .modern-grid.grid-3-col,
+    .grid-4-col, .modern-grid.grid-4-col {
+        grid-template-columns: 1fr;
+    }
+
+    .product-category-large, .modern-card {
+        min-height: auto;
+        padding: var(--spacing-lg);
+    }
+}
+
+/* 移动端优化 */
+@media (max-width: 576px) {
+    .modern-grid {
+        grid-template-columns: 1fr !important; /* 确保在小屏幕上总是单列 */
+        padding: var(--spacing-md) var(--spacing-sm);
+        gap: var(--spacing-md);
+    }
+
+    .modern-card, .product-category-large {
+        width: 100%;
+        margin-bottom: var(--spacing-md);
+    }
+}
+
 /* Flexbox utility classes */
 .flex {
     display: flex;
@@ -602,6 +805,93 @@ p {
 .advantage-card p {
     color: var(--neutral-medium);
     margin-bottom: 0;
+}
+
+/* 通用现代化网格布局 */
+.modern-grid {
+    display: grid;
+    gap: var(--spacing-xl);
+    width: 100%;
+    max-width: var(--breakpoint-xl);
+    margin: 0 auto;
+    padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.modern-grid.grid-2-col {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.modern-grid.grid-3-col {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.modern-grid.grid-4-col {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* 通用卡片样式 */
+.modern-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+    border: 1px solid var(--neutral-light);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+}
+
+.modern-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--primary-light);
+}
+
+.modern-card-header {
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--neutral-light);
+}
+
+.modern-card-body {
+    padding: var(--spacing-lg);
+    flex-grow: 1;
+}
+
+.modern-card-footer {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-top: 1px solid var(--neutral-light);
+    background-color: var(--secondary-color);
+}
+
+.modern-card-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-light);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.modern-card-icon i {
+    font-size: var(--font-size-2xl);
+    color: var(--primary-color);
+}
+
+.modern-card-title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--neutral-dark);
+    margin: 0 0 var(--spacing-md) 0;
+}
+
+.modern-card-description {
+    color: var(--neutral-medium);
+    line-height: 1.6;
+    margin: 0;
 }
 
 /* 核心优势 */
